@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Temporary LibreOffice files
+.~*
+
+# IDE files
+.vscode/
